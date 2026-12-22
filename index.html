@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe1ed">
+<title>Saeed ♡ A Little Chaos 🎀</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+:root{
+ --pink:#ff91b9;
+ --dark:#873c61;
+ --light:#fff1f6;
+ --gold:#e7b76e;
+}
+
+body{
+ background:#fff0f5;
+ color:#713c53;
+ font-family:'Cairo',sans-serif;
+ overflow-x:hidden;
+ min-height:100vh;
+}
+
+body:before{
+ content:"";
+ position:fixed;
+ inset:0;
+ background:
+ radial-gradient(circle at 10% 10%,#ffc5d955,transparent 30%),
+ radial-gradient(circle at 90% 80%,#ffb7d555,transparent 35%);
+ pointer-events:none;
+ z-index:-1;
+}
+
+#particles{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ z-index:5;
+ overflow:hidden;
+}
+
+.container{
+ width:min(92%,650px);
+ margin:auto;
+ text-align:center;
+ padding:30px 0 50px;
+}
+
+.top{
+ font-size:12px;
+ letter-spacing:3px;
+ color:#d77a9c;
+ font-weight:bold;
+}
+
+.ribbon{
+ font-size:35px;
+ margin-top:25px;
+ animation:swing 3s infinite ease-in-out;
+}
+
+@keyframes swing{
+ 0%,100%{transform:rotate(-7deg)}
+ 50%{transform:rotate(7deg)}
+}
+
+h1{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(40px,11vw,65px);
+ color:#d66c99;
+ text-shadow:2px 3px 0 white,0 8px 25px #f3a3c3;
+ margin:12px 0;
+ direction:ltr;
+}
+
+.subtitle{
+ font-size:14px;
+ color:#a66b84;
+}
+
+.divider{
+ height:2px;
+ width:70%;
+ margin:25px auto;
+ background:linear-gradient(90deg,transparent,#f5a3c3,#e7b76e,transparent);
+}
+
+.cake{
+ font-size:85px;
+ margin:22px 0;
+ animation:bounce 2s infinite ease-in-out;
+ filter:drop-shadow(0 10px 15px #e99ab355);
+}
+
+@keyframes bounce{
+ 0%,100%{transform:translateY(0)}
+ 50%{transform:translateY(-12px)}
+}
+
+.card{
+ background:#ffffffbd;
+ border:2px solid #ffd0e0;
+ border-radius:25px;
+ padding:25px 20px;
+ box-shadow:0 12px 35px #e99ab333;
+ margin:25px 0;
+}
+
+.tag{
+ color:#d17b9e;
+ font-size:12px;
+ letter-spacing:2px;
+}
+
+button{
+ font-family:'Cairo',sans-serif;
+ cursor:pointer;
+ border:none;
+ transition:.3s;
+}
+
+button:hover{
+ transform:translateY(-3px) scale(1.02);
+}
+
+.main-btn{
+ background:linear-gradient(135deg,#f49abb,#e77ca6);
+ color:white;
+ padding:15px 30px;
+ border-radius:50px;
+ font-weight:900;
+ font-size:15px;
+ box-shadow:0 8px 20px #e99ab366;
+}
+
+.intro{
+ margin-top:20px;
+ color:#ad728a;
+ font-size:13px;
+}
+
+.gift{
+ display:none;
+ animation:show 1s ease;
+}
+
+@keyframes show{
+ from{opacity:0;transform:translateY(30px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+.gift-title{
+ color:#d66c99;
+ font-size:25px;
+ margin:12px 0;
+}
+
+.envelope{
+ font-size:75px;
+ margin:15px;
+ cursor:pointer;
+ animation:float 2s infinite ease-in-out;
+}
+
+@keyframes float{
+ 50%{transform:translateY(-10px) rotate(4deg)}
+}
+
+.open-btn{
+ background:#fff0f5;
+ border:1px solid #f3a1c1;
+ color:#c7658d;
+ border-radius:30px;
+ padding:12px 25px;
+ font-weight:bold;
+}
+
+.letter{
+ display:none;
+ margin-top:25px;
+ text-align:right;
+ background:#fff8fb;
+ border:1px dashed #ed9dbb;
+ border-radius:18px;
+ padding:22px 17px;
+ animation:show 1s ease;
+}
+
+.letter h3{
+ text-align:center;
+ color:#d66c99;
+ margin-bottom:20px;
+ font-size:20px;
+}
+
+.message{
+ white-space:pre-wrap;
+ line-height:2.3;
+ font-size:14px;
+ color:#79435b;
+}
+
+.end{
+ text-align:center;
+ margin-top:25px;
+ color:#d66c99;
+ font-size:16px;
+ font-weight:900;
+}
+
+.sticker{
+ font-size:25px;
+ margin:10px;
+}
+
+.footer{
+ color:#c38ba2;
+ font-size:11px;
+ margin-top:35px;
+}
+
+.music-btn{
+ margin-top:15px;
+ color:#bd7190;
+ background:white;
+ border:1px solid #f4c1d4;
+ padding:9px 20px;
+ border-radius:30px;
+ font-size:12px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<main class="container">
+
+<div class="top">A SPECIAL DAY FOR SOMEONE SPECIAL ♡</div>
+
+<div class="ribbon">🎀</div>
+
+<h1>Happy Birthday</h1>
+
+<div class="subtitle">
+Today is all about you, Saeed! 🥹💗
+</div>
+
+<div class="divider"></div>
+
+<div class="cake">🎂</div>
+
+<div style="font-size:23px;font-weight:900;color:#d66c99">
+عيد ميلاد سعيد يا كوكو 🥳
+</div>
+
+<p class="intro">
+يلا يا عم افتح مفاجأتك قبل ما أغير رأيي 😹🙈
+</p>
+
+<div class="card">
+
+<div class="tag">YOUR SPECIAL DAY ✨</div>
+
+<h2 style="margin:15px;color:#d66c99">
+A LITTLE CHAOS FOR YOU!
+</h2>
+
+<p style="font-size:13px;color:#a66b84;line-height:2">
+يوم جديد، سنة جديدة، وصداع جديد للي حواليك 😂
+<br>
+بس النهارده ليك معاملة خاصة شوية 🎀
+</p>
+
+<br>
+
+<button class="main-btn" onclick="showGift()">
+افتح الهدية يا كوكو 🎁
+</button>
+
+</div>
+
+<section class="gift" id="gift">
+
+<div class="card">
+
+<div class="sticker">🦋 🌷 🎀 🦋</div>
+
+<h2 class="gift-title">SURPRISE!! 💗</h2>
+
+<p style="font-size:13px;color:#aa7189">
+فيه حد بعتلك رسالة مخصوص...
+</p>
+
+<div class="envelope" onclick="openLetter()">💌</div>
+
+<button class="open-btn" onclick="openLetter()">
+افتح الظرف يا أبو ضحكة جنان 🙈
+</button>
+
+<div class="letter" id="letter">
+
+<h3>To My Favorite Koko 💗</h3>
+
+<div class="message" id="message"></div>
+
+<div class="end">
+Happy Birthday, Koko! 🥹💗
+</div>
+
+<div style="text-align:center;font-size:24px;margin-top:20px">
+🎀 🦋 🌷 🎂 💗
+</div>
+
+</div>
+</div>
+
+</section>
+
+<div class="footer">
+MADE WITH LOVE & A LITTLE BIT OF TROUBLE 😹
+<br><br>
+A LITTLE CHAOS — 2026 ♡
+</div>
+
+</main>
+
+<script>
+
+// الرسالة الأصلية من منة
+const originalMessage = `*كل سنه وانت طيب وعقبال مليون سنة ي كوكو ​​ᥬ🥹🥳᭄*
+*كل سنه وانت معانا وكل سنه وانت بنسبالي طفل ​​ᥬ🥹🙈᭄*
+*وكل سنه وانت طيب ي اطيب حد شفته ف حياتي وكل سنه واحنا سواء ونكد عليك واسرق منك وتكون انت باعت بف ​​​​ᥬ🙈😹᭄ᥬكل سنه وانت طيب ي اطيب مافي الخلق واقولك الحقيقه بقا كل سنه وانت طيب ي ابو ضحكه جنان ​​ᥬ🙈🥹᭄اليوم اجمل الايام واروع اليالي ​​ᥬ​​ᥬاليوم غنت الساعه ورقصت الثواني ​​ᥬ🥹🥳᭄ من جمال التاريخ ​​ᥬ🥳💗᭄اليوم تعزف الاشجار وانا كنت معاهاا متقلقش ​​​​ᥬ😹🙈᭄والله كنت مفكره انو بتوع المجال مش كويسين بس بجد اخ علي الي في الدنيا اني كسبتك وكل سنه وانت طيب ي اغلي اخ واحسن رفيق واعز صديق ويارب تفضل طول العمر مبسوط وانا افصل استفزك ​​ᥬ😝​​ᥬ😹᭄ 𝑯𝒂𝒑𝒑𝒚 𝒃𝒊𝒓𝒕𝒉𝒅𝒂𝒚, 𝒎𝒚 𝒅𝒆𝒂𝒓𝒆𝒔𝒕 𝒐𝒏𝒆 𝒊𝒏 𝒕𝒉𝒆 𝒘𝒐𝒓𝒍𝒅*`;
+
+function showGift(){
+ const gift=document.getElementById("gift");
+ gift.style.display="block";
+ gift.scrollIntoView({behavior:"smooth",block:"center"});
+ celebration();
+}
+
+function openLetter(){
+ const letter=document.getElementById("letter");
+ letter.style.display="block";
+
+ if(!letter.dataset.loaded){
+  document.getElementById("message").textContent=originalMessage;
+  letter.dataset.loaded="true";
+ }
+
+ letter.scrollIntoView({behavior:"smooth",block:"center"});
+ celebration();
+}
+
+// Floating decorations
+const symbols=["🎀","💗","🦋","🌷","✨","💕","🍓","⭐"];
+
+function celebration(){
+ for(let i=0;i<35;i++){
+  setTimeout(()=>{
+   const el=document.createElement("span");
+   el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+   el.style.position="fixed";
+   el.style.left=Math.random()*100+"vw";
+   el.style.bottom="-30px";
+   el.style.fontSize=(17+Math.random()*19)+"px";
+   el.style.pointerEvents="none";
+   el.style.zIndex="10";
+   el.style.transition="transform 3s linear, opacity 3s";
+   document.body.appendChild(el);
+
+   requestAnimationFrame(()=>{
+    el.style.transform=`translateY(-${innerHeight+100}px) rotate(${Math.random()*300}deg)`;
+    el.style.opacity="0";
+   });
+
+   setTimeout(()=>el.remove(),3200);
+  },i*50);
+ }
+}
+
+// Click decorations
+document.addEventListener("click",e=>{
+ if(e.target.closest("button")||e.target.closest(".envelope"))return;
+
+ const el=document.createElement("span");
+ el.textContent="💗";
+ el.style.position="fixed";
+ el.style.left=e.clientX+"px";
+ el.style.top=e.clientY+"px";
+ el.style.pointerEvents="none";
+ el.style.zIndex="20";
+ el.style.fontSize="22px";
+ el.style.transition="all 1s";
+ document.body.appendChild(el);
+
+ requestAnimationFrame(()=>{
+  el.style.transform="translateY(-65px) scale(1.5)";
+  el.style.opacity="0";
+ });
+
+ setTimeout(()=>el.remove(),1100);
+});
+
+// First celebration
+setTimeout(celebration,1000);
+
+</script>
+
+</body>
+</html>
